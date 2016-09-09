@@ -1,0 +1,3 @@
+Welcome to the semforms wiki !
+
+The semforms project is developped on the the Jean-Marc Vanel's [repository](https://github.com/jmvanel/semantic_forms/) ...
